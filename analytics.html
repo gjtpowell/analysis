@@ -15,6 +15,7 @@ a { color: inherit; }
 .hero p { font-size: 19px; max-width: 900px; margin: 0 0 18px 0; color: #e5edf5; }
 .hero-tags { margin-top: 24px; display: flex; flex-wrap: wrap; gap: 10px; }
 .hero-tag { display: inline-block; background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.22); border-radius: 20px; padding: 7px 13px; font-size: 14px; color: white; text-decoration: none; }
+.hero-tag-page { background: #39799e; border: 1px solid #8bc8ec; color: white; }
 .hero-tag:hover { background: rgba(255,255,255,0.22); }
 .browse-wrapper { background: white; border-bottom: 1px solid #d8e0e6; }
 .browse { max-width: 1200px; margin: 0 auto; padding: 18px 24px; display: flex; flex-wrap: wrap; gap: 12px 24px; }
@@ -74,12 +75,12 @@ a { color: inherit; }
 <section class="hero">
 <div class="hero-inner">
 <h1>Analytics</h1>
-<p>Data quality, completeness and cross-dataset diagnostics showing where information is missing, inconsistent or unsuitable for reliable analysis.</p>
+<p>Analytics and visualization of various datasets to identify patterns, trends, and insights for informed decision-making.</p>
 <div class="hero-tags"><a class="hero-tag" href="index.html">Portfolio Home</a></div>
 </div>
 </section>
 <div class="browse-wrapper">
-<div class="browse">
+# <div class="browse">
 <a class="browse-category-title" href="tolls.html">Tolls</a>
 <a class="browse-category-title" href="engineering.html">Engineering</a>
 <a class="browse-category-title" href="insurance.html">Insurance</a>
@@ -89,8 +90,12 @@ a { color: inherit; }
 <a class="browse-category-title" href="economics.html">Economics</a>
 <a class="browse-category-title" href="sentiment.html">Sentiment</a>
 <a class="browse-category-title" href="climate.html">Climate</a>
+<a class="browse-category-title" href="coastal_v1.html">Coastal-V1</a>
+<a class="browse-category-title" href="coastal_v2.html">Coastal-V2</a>
+<a class="browse-category-title" href="coastal_v3.html">Coastal-V3</a>
+<a class="browse-category-title" href="coastal_v4.html">Coastal-V4</a>
+<a class="browse-category-title" href="climate_atlas.html">Climate Atlas</a>
 <a class="browse-category-title" href="analytics.html">Analytics</a>
-<a class="browse-category-title" href="data_architecture.html">Data Architecture</a>
 
 </div>
 </div>
@@ -99,6 +104,18 @@ a { color: inherit; }
 <p class="section-description" style="color: red; font-style: italic;">The underlying data pipelines and visualizations are refreshed automatically each day as new source data becomes available.</p>
 <div class="group">
 <div class="gallery">
+<div class="visual-card">
+<a href="analytics/coastal_lifetime_probability.png" target="_blank">
+<img src="analytics/coastal_lifetime_probability.png" alt="Coastal Lifetime Probability" loading="lazy">
+<div class="visual-title">Coastal Lifetime Probability</div>
+</a>
+</div>
+<div class="visual-card">
+<a href="analytics/coastal_water_levels_illustrated.png" target="_blank">
+<img src="analytics/coastal_water_levels_illustrated.png" alt="Coastal Water Levels Illustrated" loading="lazy">
+<div class="visual-title">Coastal Water Levels Illustrated</div>
+</a>
+</div>
 <div class="visual-card">
 <a href="analytics/demographics_data_quality_curate_heatmap.png" target="_blank">
 <img src="analytics/demographics_data_quality_curate_heatmap.png" alt="Demographics Data Quality Curate Heatmap" loading="lazy">
@@ -109,6 +126,12 @@ a { color: inherit; }
 <a href="analytics/demographics_data_quality_raw_heatmap.png" target="_blank">
 <img src="analytics/demographics_data_quality_raw_heatmap.png" alt="Demographics Data Quality Raw Heatmap" loading="lazy">
 <div class="visual-title">Demographics Data Quality Raw Heatmap</div>
+</a>
+</div>
+<div class="visual-card">
+<a href="analytics/drought_data_retention.png" target="_blank">
+<img src="analytics/drought_data_retention.png" alt="Drought Data Retention" loading="lazy">
+<div class="visual-title">Drought Data Retention</div>
 </a>
 </div>
 <div class="visual-card">
@@ -179,55 +202,13 @@ a { color: inherit; }
 </div>
 </div>
 </div>
-<div class="group" id="group-analytics-tmp">
-<h3>Tmp</h3>
+<div class="group" id="group-analytics-geospatial">
+<h3>Geospatial</h3>
 <div class="gallery">
 <div class="visual-card">
-<a href="analytics/tmp/missing_data_quality_pct_missing.png" target="_blank">
-<img src="analytics/tmp/missing_data_quality_pct_missing.png" alt="Missing Data Quality Pct Missing" loading="lazy">
-<div class="visual-title">Missing Data Quality Pct Missing</div>
-</a>
-</div>
-<div class="visual-card">
-<a href="analytics/tmp/missing_data_quality_scatter_all.png" target="_blank">
-<img src="analytics/tmp/missing_data_quality_scatter_all.png" alt="Missing Data Quality Scatter All" loading="lazy">
-<div class="visual-title">Missing Data Quality Scatter All</div>
-</a>
-</div>
-<div class="visual-card">
-<a href="analytics/tmp/missing_data_quality_scatter_last_10_years.png" target="_blank">
-<img src="analytics/tmp/missing_data_quality_scatter_last_10_years.png" alt="Missing Data Quality Scatter Last 10 Years" loading="lazy">
-<div class="visual-title">Missing Data Quality Scatter Last 10 Years</div>
-</a>
-</div>
-<div class="visual-card">
-<a href="analytics/tmp/missing_data_quality_scatter_last_1_year.png" target="_blank">
-<img src="analytics/tmp/missing_data_quality_scatter_last_1_year.png" alt="Missing Data Quality Scatter Last 1 Year" loading="lazy">
-<div class="visual-title">Missing Data Quality Scatter Last 1 Year</div>
-</a>
-</div>
-<div class="visual-card">
-<a href="analytics/tmp/missing_data_quality_scatter_last_2_years.png" target="_blank">
-<img src="analytics/tmp/missing_data_quality_scatter_last_2_years.png" alt="Missing Data Quality Scatter Last 2 Years" loading="lazy">
-<div class="visual-title">Missing Data Quality Scatter Last 2 Years</div>
-</a>
-</div>
-<div class="visual-card">
-<a href="analytics/tmp/missing_data_quality_scatter_last_5_years.png" target="_blank">
-<img src="analytics/tmp/missing_data_quality_scatter_last_5_years.png" alt="Missing Data Quality Scatter Last 5 Years" loading="lazy">
-<div class="visual-title">Missing Data Quality Scatter Last 5 Years</div>
-</a>
-</div>
-<div class="visual-card">
-<a href="analytics/tmp/missing_data_quality_scatter_since_1925.png" target="_blank">
-<img src="analytics/tmp/missing_data_quality_scatter_since_1925.png" alt="Missing Data Quality Scatter Since 1925" loading="lazy">
-<div class="visual-title">Missing Data Quality Scatter Since 1925</div>
-</a>
-</div>
-<div class="visual-card">
-<a href="analytics/tmp/missing_data_quality_scatter_since_1955.png" target="_blank">
-<img src="analytics/tmp/missing_data_quality_scatter_since_1955.png" alt="Missing Data Quality Scatter Since 1955" loading="lazy">
-<div class="visual-title">Missing Data Quality Scatter Since 1955</div>
+<a href="analytics/geospatial/chapter8_preview.png" target="_blank">
+<img src="analytics/geospatial/chapter8_preview.png" alt="Chapter8 Preview" loading="lazy">
+<div class="visual-title">Chapter8 Preview</div>
 </a>
 </div>
 </div>
