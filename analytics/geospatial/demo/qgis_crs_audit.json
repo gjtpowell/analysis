@@ -1,0 +1,7 @@
+{
+  "qgis_version": "3.40.6-Bratislava",
+  "checked": 193,
+  "passed": 193,
+  "check": "QGIS validity, authority, name, units and geographic/projected type",
+  "scope": "Chapter 8 selected CRS definitions only; not full QGIS catalogue or operation validation"
+}

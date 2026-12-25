@@ -1,0 +1,8 @@
+{
+  "source_epsg": 2240,
+  "drawing_units": "US survey foot (1200/3937 metre)",
+  "point_count": 100,
+  "readback_max_difference_usft": 6.752088665962219e-09,
+  "gdal_version": "3.10.3",
+  "limitations": "2D point entities only. CRS and units must be assigned in CAD; IDs/attributes remain in CSV and GeoPackage. No site-grid rotation or ground scale applied."
+}

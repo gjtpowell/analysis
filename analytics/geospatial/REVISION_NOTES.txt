@@ -1,0 +1,25 @@
+HANDWRITTEN REVIEW — ACTIONS COMPLETED
+
+1. Clarify the closing paragraph and avoid unnecessary vendor references.
+   Rewrote purpose/closing text on all chapters and landing pages. Each chapter
+   now has an explicit engineering takeaway and a standalone purpose.
+2. Remove the vendor reference tables and use QGIS-supported coordinate systems.
+   Removed obsolete reference links; use actual QGIS/PROJ/EPSG definitions.
+   All 193 CRS choices in the converter were checked using QGIS 3.40.6.
+   Named examples in the vertical chapter were checked too.
+   The audit is in demo/qgis_crs_audit.csv, with a reproducible Python script.
+3. Explain why Georgia appears and ensure an independent example.
+   All nine chapters and both landing pages introduce the specific GIS-to-CAD
+   use case, units and CRS codes. The samples are derived from explicit synthetic
+   NAD83 longitude/latitude seeds, not field measurements. Reproduction code
+   and CSVs are in demo/. Chapter 9 uses the same 100-point example.
+4. Review the full content for coherence and intellectual-property concerns.
+   Reviewed all chapter text and illustrative SVG labels; rebuilt four maps
+   from documented Natural Earth-derived QGIS data with reproduction code.
+   Sources and attribution are transparent, including IOGP/EPSG terms.
+   Earlier project diagrams are retained; this is not formal rights clearance.
+
+Additional work: integrated the latest Chapter 9 with actual QGIS results,
+CAD/GIS files and local PostGIS scripts; preserved Chapter 8 browser code.
+All public pages and HTML navigation regenerated. Superseded landing-page
+backups from the uploaded archive are intentionally not packaged.

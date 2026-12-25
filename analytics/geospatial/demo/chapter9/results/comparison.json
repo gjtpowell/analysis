@@ -1,0 +1,26 @@
+[
+  {
+    "file": "proj_points.csv",
+    "points": 100,
+    "max_difference_usft": 0.0,
+    "rmse_usft": 0.0,
+    "tolerance_usft": 0.002,
+    "passed": true
+  },
+  {
+    "file": "qgis_points.csv",
+    "points": 100,
+    "max_difference_usft": 0.0006567604706296394,
+    "rmse_usft": 0.00038256605376517497,
+    "tolerance_usft": 0.002,
+    "passed": true
+  },
+  {
+    "file": "browser_points.csv",
+    "points": 100,
+    "max_difference_usft": 0.0006646531384997749,
+    "rmse_usft": 0.00038370372625150576,
+    "tolerance_usft": 0.002,
+    "passed": true
+  }
+]

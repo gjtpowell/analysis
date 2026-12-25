@@ -1,0 +1,10 @@
+{
+  "engine": "PyQGIS",
+  "qgis_version": "3.40.6-Bratislava",
+  "source_epsg": 26916,
+  "target_epsg": 2240,
+  "rows": 100,
+  "elapsed_seconds": 1.324513,
+  "max_roundtrip_m": 2e-09,
+  "limitations": "Synthetic 2D same-datum example; not survey certification."
+}

@@ -1,0 +1,194 @@
+epsg,name,qgis_unit,browser_group,status
+2225,NAD83 / California zone 1 (ftUS),feet (US survey),NAD83 State Plane — selected zones,pass
+2226,NAD83 / California zone 2 (ftUS),feet (US survey),NAD83 State Plane — selected zones,pass
+2227,NAD83 / California zone 3 (ftUS),feet (US survey),NAD83 State Plane — selected zones,pass
+2228,NAD83 / California zone 4 (ftUS),feet (US survey),NAD83 State Plane — selected zones,pass
+2229,NAD83 / California zone 5 (ftUS),feet (US survey),NAD83 State Plane — selected zones,pass
+2230,NAD83 / California zone 6 (ftUS),feet (US survey),NAD83 State Plane — selected zones,pass
+2232,NAD83 / Colorado Central (ftUS),feet (US survey),NAD83 State Plane — selected zones,pass
+2236,NAD83 / Florida East (ftUS),feet (US survey),NAD83 State Plane — selected zones,pass
+2237,NAD83 / Florida West (ftUS),feet (US survey),NAD83 State Plane — selected zones,pass
+2239,NAD83 / Georgia East (ftUS),feet (US survey),NAD83 State Plane — selected zones,pass
+2240,NAD83 / Georgia West (ftUS),feet (US survey),NAD83 State Plane — selected zones,pass
+2249,NAD83 / Massachusetts Mainland (ftUS),feet (US survey),NAD83 State Plane — selected zones,pass
+2250,NAD83 / Massachusetts Island (ftUS),feet (US survey),NAD83 State Plane — selected zones,pass
+2260,NAD83 / New York East (ftUS),feet (US survey),NAD83 State Plane — selected zones,pass
+2261,NAD83 / New York Central (ftUS),feet (US survey),NAD83 State Plane — selected zones,pass
+2262,NAD83 / New York West (ftUS),feet (US survey),NAD83 State Plane — selected zones,pass
+2263,NAD83 / New York Long Island (ftUS),feet (US survey),NAD83 State Plane — selected zones,pass
+2264,NAD83 / North Carolina (ftUS),feet (US survey),NAD83 State Plane — selected zones,pass
+2272,NAD83 / Pennsylvania South (ftUS),feet (US survey),NAD83 State Plane — selected zones,pass
+2277,NAD83 / Texas Central (ftUS),feet (US survey),NAD83 State Plane — selected zones,pass
+2283,NAD83 / Virginia North (ftUS),feet (US survey),NAD83 State Plane — selected zones,pass
+2285,NAD83 / Washington North (ftUS),feet (US survey),NAD83 State Plane — selected zones,pass
+3424,NAD83 / New Jersey (ftUS),feet (US survey),NAD83 State Plane — selected zones,pass
+3435,NAD83 / Illinois East (ftUS),feet (US survey),NAD83 State Plane — selected zones,pass
+4269,NAD83,degrees,Geographic,pass
+4326,WGS 84,degrees,Geographic,pass
+26901,NAD83 / UTM zone 1N,meters,NAD83 UTM,pass
+26902,NAD83 / UTM zone 2N,meters,NAD83 UTM,pass
+26903,NAD83 / UTM zone 3N,meters,NAD83 UTM,pass
+26904,NAD83 / UTM zone 4N,meters,NAD83 UTM,pass
+26905,NAD83 / UTM zone 5N,meters,NAD83 UTM,pass
+26906,NAD83 / UTM zone 6N,meters,NAD83 UTM,pass
+26907,NAD83 / UTM zone 7N,meters,NAD83 UTM,pass
+26908,NAD83 / UTM zone 8N,meters,NAD83 UTM,pass
+26909,NAD83 / UTM zone 9N,meters,NAD83 UTM,pass
+26910,NAD83 / UTM zone 10N,meters,NAD83 UTM,pass
+26911,NAD83 / UTM zone 11N,meters,NAD83 UTM,pass
+26912,NAD83 / UTM zone 12N,meters,NAD83 UTM,pass
+26913,NAD83 / UTM zone 13N,meters,NAD83 UTM,pass
+26914,NAD83 / UTM zone 14N,meters,NAD83 UTM,pass
+26915,NAD83 / UTM zone 15N,meters,NAD83 UTM,pass
+26916,NAD83 / UTM zone 16N,meters,NAD83 UTM,pass
+26917,NAD83 / UTM zone 17N,meters,NAD83 UTM,pass
+26918,NAD83 / UTM zone 18N,meters,NAD83 UTM,pass
+26919,NAD83 / UTM zone 19N,meters,NAD83 UTM,pass
+26920,NAD83 / UTM zone 20N,meters,NAD83 UTM,pass
+26921,NAD83 / UTM zone 21N,meters,NAD83 UTM,pass
+26922,NAD83 / UTM zone 22N,meters,NAD83 UTM,pass
+26923,NAD83 / UTM zone 23N,meters,NAD83 UTM,pass
+26941,NAD83 / California zone 1,meters,NAD83 State Plane — selected zones,pass
+26942,NAD83 / California zone 2,meters,NAD83 State Plane — selected zones,pass
+26943,NAD83 / California zone 3,meters,NAD83 State Plane — selected zones,pass
+26944,NAD83 / California zone 4,meters,NAD83 State Plane — selected zones,pass
+26945,NAD83 / California zone 5,meters,NAD83 State Plane — selected zones,pass
+26946,NAD83 / California zone 6,meters,NAD83 State Plane — selected zones,pass
+26954,NAD83 / Colorado Central,meters,NAD83 State Plane — selected zones,pass
+26958,NAD83 / Florida East,meters,NAD83 State Plane — selected zones,pass
+26959,NAD83 / Florida West,meters,NAD83 State Plane — selected zones,pass
+26966,NAD83 / Georgia East,meters,NAD83 State Plane — selected zones,pass
+26967,NAD83 / Georgia West,meters,NAD83 State Plane — selected zones,pass
+26971,NAD83 / Illinois East,meters,NAD83 State Plane — selected zones,pass
+26986,NAD83 / Massachusetts Mainland,meters,NAD83 State Plane — selected zones,pass
+26987,NAD83 / Massachusetts Island,meters,NAD83 State Plane — selected zones,pass
+32111,NAD83 / New Jersey,meters,NAD83 State Plane — selected zones,pass
+32115,NAD83 / New York East,meters,NAD83 State Plane — selected zones,pass
+32116,NAD83 / New York Central,meters,NAD83 State Plane — selected zones,pass
+32117,NAD83 / New York West,meters,NAD83 State Plane — selected zones,pass
+32118,NAD83 / New York Long Island,meters,NAD83 State Plane — selected zones,pass
+32119,NAD83 / North Carolina,meters,NAD83 State Plane — selected zones,pass
+32129,NAD83 / Pennsylvania South,meters,NAD83 State Plane — selected zones,pass
+32139,NAD83 / Texas Central,meters,NAD83 State Plane — selected zones,pass
+32146,NAD83 / Virginia North,meters,NAD83 State Plane — selected zones,pass
+32148,NAD83 / Washington North,meters,NAD83 State Plane — selected zones,pass
+32601,WGS 84 / UTM zone 1N,meters,WGS84 UTM,pass
+32602,WGS 84 / UTM zone 2N,meters,WGS84 UTM,pass
+32603,WGS 84 / UTM zone 3N,meters,WGS84 UTM,pass
+32604,WGS 84 / UTM zone 4N,meters,WGS84 UTM,pass
+32605,WGS 84 / UTM zone 5N,meters,WGS84 UTM,pass
+32606,WGS 84 / UTM zone 6N,meters,WGS84 UTM,pass
+32607,WGS 84 / UTM zone 7N,meters,WGS84 UTM,pass
+32608,WGS 84 / UTM zone 8N,meters,WGS84 UTM,pass
+32609,WGS 84 / UTM zone 9N,meters,WGS84 UTM,pass
+32610,WGS 84 / UTM zone 10N,meters,WGS84 UTM,pass
+32611,WGS 84 / UTM zone 11N,meters,WGS84 UTM,pass
+32612,WGS 84 / UTM zone 12N,meters,WGS84 UTM,pass
+32613,WGS 84 / UTM zone 13N,meters,WGS84 UTM,pass
+32614,WGS 84 / UTM zone 14N,meters,WGS84 UTM,pass
+32615,WGS 84 / UTM zone 15N,meters,WGS84 UTM,pass
+32616,WGS 84 / UTM zone 16N,meters,WGS84 UTM,pass
+32617,WGS 84 / UTM zone 17N,meters,WGS84 UTM,pass
+32618,WGS 84 / UTM zone 18N,meters,WGS84 UTM,pass
+32619,WGS 84 / UTM zone 19N,meters,WGS84 UTM,pass
+32620,WGS 84 / UTM zone 20N,meters,WGS84 UTM,pass
+32621,WGS 84 / UTM zone 21N,meters,WGS84 UTM,pass
+32622,WGS 84 / UTM zone 22N,meters,WGS84 UTM,pass
+32623,WGS 84 / UTM zone 23N,meters,WGS84 UTM,pass
+32624,WGS 84 / UTM zone 24N,meters,WGS84 UTM,pass
+32625,WGS 84 / UTM zone 25N,meters,WGS84 UTM,pass
+32626,WGS 84 / UTM zone 26N,meters,WGS84 UTM,pass
+32627,WGS 84 / UTM zone 27N,meters,WGS84 UTM,pass
+32628,WGS 84 / UTM zone 28N,meters,WGS84 UTM,pass
+32629,WGS 84 / UTM zone 29N,meters,WGS84 UTM,pass
+32630,WGS 84 / UTM zone 30N,meters,WGS84 UTM,pass
+32631,WGS 84 / UTM zone 31N,meters,WGS84 UTM,pass
+32632,WGS 84 / UTM zone 32N,meters,WGS84 UTM,pass
+32633,WGS 84 / UTM zone 33N,meters,WGS84 UTM,pass
+32634,WGS 84 / UTM zone 34N,meters,WGS84 UTM,pass
+32635,WGS 84 / UTM zone 35N,meters,WGS84 UTM,pass
+32636,WGS 84 / UTM zone 36N,meters,WGS84 UTM,pass
+32637,WGS 84 / UTM zone 37N,meters,WGS84 UTM,pass
+32638,WGS 84 / UTM zone 38N,meters,WGS84 UTM,pass
+32639,WGS 84 / UTM zone 39N,meters,WGS84 UTM,pass
+32640,WGS 84 / UTM zone 40N,meters,WGS84 UTM,pass
+32641,WGS 84 / UTM zone 41N,meters,WGS84 UTM,pass
+32642,WGS 84 / UTM zone 42N,meters,WGS84 UTM,pass
+32643,WGS 84 / UTM zone 43N,meters,WGS84 UTM,pass
+32644,WGS 84 / UTM zone 44N,meters,WGS84 UTM,pass
+32645,WGS 84 / UTM zone 45N,meters,WGS84 UTM,pass
+32646,WGS 84 / UTM zone 46N,meters,WGS84 UTM,pass
+32647,WGS 84 / UTM zone 47N,meters,WGS84 UTM,pass
+32648,WGS 84 / UTM zone 48N,meters,WGS84 UTM,pass
+32649,WGS 84 / UTM zone 49N,meters,WGS84 UTM,pass
+32650,WGS 84 / UTM zone 50N,meters,WGS84 UTM,pass
+32651,WGS 84 / UTM zone 51N,meters,WGS84 UTM,pass
+32652,WGS 84 / UTM zone 52N,meters,WGS84 UTM,pass
+32653,WGS 84 / UTM zone 53N,meters,WGS84 UTM,pass
+32654,WGS 84 / UTM zone 54N,meters,WGS84 UTM,pass
+32655,WGS 84 / UTM zone 55N,meters,WGS84 UTM,pass
+32656,WGS 84 / UTM zone 56N,meters,WGS84 UTM,pass
+32657,WGS 84 / UTM zone 57N,meters,WGS84 UTM,pass
+32658,WGS 84 / UTM zone 58N,meters,WGS84 UTM,pass
+32659,WGS 84 / UTM zone 59N,meters,WGS84 UTM,pass
+32660,WGS 84 / UTM zone 60N,meters,WGS84 UTM,pass
+32701,WGS 84 / UTM zone 1S,meters,WGS84 UTM,pass
+32702,WGS 84 / UTM zone 2S,meters,WGS84 UTM,pass
+32703,WGS 84 / UTM zone 3S,meters,WGS84 UTM,pass
+32704,WGS 84 / UTM zone 4S,meters,WGS84 UTM,pass
+32705,WGS 84 / UTM zone 5S,meters,WGS84 UTM,pass
+32706,WGS 84 / UTM zone 6S,meters,WGS84 UTM,pass
+32707,WGS 84 / UTM zone 7S,meters,WGS84 UTM,pass
+32708,WGS 84 / UTM zone 8S,meters,WGS84 UTM,pass
+32709,WGS 84 / UTM zone 9S,meters,WGS84 UTM,pass
+32710,WGS 84 / UTM zone 10S,meters,WGS84 UTM,pass
+32711,WGS 84 / UTM zone 11S,meters,WGS84 UTM,pass
+32712,WGS 84 / UTM zone 12S,meters,WGS84 UTM,pass
+32713,WGS 84 / UTM zone 13S,meters,WGS84 UTM,pass
+32714,WGS 84 / UTM zone 14S,meters,WGS84 UTM,pass
+32715,WGS 84 / UTM zone 15S,meters,WGS84 UTM,pass
+32716,WGS 84 / UTM zone 16S,meters,WGS84 UTM,pass
+32717,WGS 84 / UTM zone 17S,meters,WGS84 UTM,pass
+32718,WGS 84 / UTM zone 18S,meters,WGS84 UTM,pass
+32719,WGS 84 / UTM zone 19S,meters,WGS84 UTM,pass
+32720,WGS 84 / UTM zone 20S,meters,WGS84 UTM,pass
+32721,WGS 84 / UTM zone 21S,meters,WGS84 UTM,pass
+32722,WGS 84 / UTM zone 22S,meters,WGS84 UTM,pass
+32723,WGS 84 / UTM zone 23S,meters,WGS84 UTM,pass
+32724,WGS 84 / UTM zone 24S,meters,WGS84 UTM,pass
+32725,WGS 84 / UTM zone 25S,meters,WGS84 UTM,pass
+32726,WGS 84 / UTM zone 26S,meters,WGS84 UTM,pass
+32727,WGS 84 / UTM zone 27S,meters,WGS84 UTM,pass
+32728,WGS 84 / UTM zone 28S,meters,WGS84 UTM,pass
+32729,WGS 84 / UTM zone 29S,meters,WGS84 UTM,pass
+32730,WGS 84 / UTM zone 30S,meters,WGS84 UTM,pass
+32731,WGS 84 / UTM zone 31S,meters,WGS84 UTM,pass
+32732,WGS 84 / UTM zone 32S,meters,WGS84 UTM,pass
+32733,WGS 84 / UTM zone 33S,meters,WGS84 UTM,pass
+32734,WGS 84 / UTM zone 34S,meters,WGS84 UTM,pass
+32735,WGS 84 / UTM zone 35S,meters,WGS84 UTM,pass
+32736,WGS 84 / UTM zone 36S,meters,WGS84 UTM,pass
+32737,WGS 84 / UTM zone 37S,meters,WGS84 UTM,pass
+32738,WGS 84 / UTM zone 38S,meters,WGS84 UTM,pass
+32739,WGS 84 / UTM zone 39S,meters,WGS84 UTM,pass
+32740,WGS 84 / UTM zone 40S,meters,WGS84 UTM,pass
+32741,WGS 84 / UTM zone 41S,meters,WGS84 UTM,pass
+32742,WGS 84 / UTM zone 42S,meters,WGS84 UTM,pass
+32743,WGS 84 / UTM zone 43S,meters,WGS84 UTM,pass
+32744,WGS 84 / UTM zone 44S,meters,WGS84 UTM,pass
+32745,WGS 84 / UTM zone 45S,meters,WGS84 UTM,pass
+32746,WGS 84 / UTM zone 46S,meters,WGS84 UTM,pass
+32747,WGS 84 / UTM zone 47S,meters,WGS84 UTM,pass
+32748,WGS 84 / UTM zone 48S,meters,WGS84 UTM,pass
+32749,WGS 84 / UTM zone 49S,meters,WGS84 UTM,pass
+32750,WGS 84 / UTM zone 50S,meters,WGS84 UTM,pass
+32751,WGS 84 / UTM zone 51S,meters,WGS84 UTM,pass
+32752,WGS 84 / UTM zone 52S,meters,WGS84 UTM,pass
+32753,WGS 84 / UTM zone 53S,meters,WGS84 UTM,pass
+32754,WGS 84 / UTM zone 54S,meters,WGS84 UTM,pass
+32755,WGS 84 / UTM zone 55S,meters,WGS84 UTM,pass
+32756,WGS 84 / UTM zone 56S,meters,WGS84 UTM,pass
+32757,WGS 84 / UTM zone 57S,meters,WGS84 UTM,pass
+32758,WGS 84 / UTM zone 58S,meters,WGS84 UTM,pass
+32759,WGS 84 / UTM zone 59S,meters,WGS84 UTM,pass
+32760,WGS 84 / UTM zone 60S,meters,WGS84 UTM,pass
