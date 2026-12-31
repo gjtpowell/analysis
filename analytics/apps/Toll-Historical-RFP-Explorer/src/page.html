@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="generator" content="dataworks-historical-rfp-v1">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Historical RFP Explorer | DataWorksWithAI</title>
+<style>
+@font-face{font-family:Plex;src:url(data:font/ttf;base64,@@REGULAR@@)}
+@font-face{font-family:Plex;font-weight:bold;src:url(data:font/ttf;base64,@@BOLD@@)}
+@font-face{font-family:Display;src:url(data:font/ttf;base64,@@SERIF@@)}
+:root{--ink:#212922;--green:#225442;--paper:#f6f5ef;--gold:#ffc04f;--quiet:#576259;--line:#dcded4;--cream:#f9efcf}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.45 Plex,Arial,sans-serif;background:var(--paper);color:var(--ink)}
+button,a,input,select{font:inherit;color:inherit;min-width:0}
+button,a,select{cursor:pointer}
+button,a,.flex{display:inline-flex;align-items:center;justify-content:center;gap:8px}
+a{text-decoration:none}
+button{border:0;background:transparent;padding:0}
+a:hover,button:hover{color:var(--green);text-decoration:underline;text-underline-offset:4px}
+button:disabled{opacity:.45;cursor:default;text-decoration:none}
+:focus-visible{outline:3px solid #e58e00;outline-offset:3px}
+[hidden]{display:none!important}
+h1,h2,h3,p{margin:0}
+svg{flex:none;width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+.wrap{width:min(93%,1510px);margin:auto}
+.line{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{background:#19211c;color:#fff}
+header .line{height:61px}
+.brand{font:bold 21px Plex;letter-spacing:-.9px;gap:10px}
+.brand svg{color:var(--gold);width:34px;height:34px}
+header button,header a{font-weight:bold}
+header button{font-size:15px}
+header a:hover,header button:hover,header button[aria-pressed=true]{color:var(--gold)}
+header .flex{gap:22px}
+#savedCount{color:#19211c;background:var(--gold);border-radius:12px;padding:1px 7px;font-size:13px}
+#compare{border:1px solid #758077;padding:7px 13px;border-radius:5px}
+.hero{background:#19211c;position:relative;isolation:isolate;color:#fffdf5}
+.hero:before{content:"";position:absolute;inset:0 0 0 auto;width:min(100%,1770px);z-index:-1;background:linear-gradient(90deg,#19211c 0%,#161f19eb 23%,#111b1644 60%,#0001 100%),url(data:image/webp;base64,@@HERO@@) center 35%/cover no-repeat}
+.hero .wrap{padding:27px 0 30px}
+.kicker,.tag{font-weight:bold;letter-spacing:1.7px;font-size:12px;color:var(--green);text-transform:uppercase}
+.kicker{color:#ffca71;display:flex;gap:11px;align-items:center}
+.kicker:before{content:"";display:inline-block;width:27px;height:2px;background:currentColor}
+h1{font:400 clamp(36px,4vw,61px)/1.08 Display,Georgia,serif;letter-spacing:-1.8px;margin:9px 0 20px}
+form{display:flex;align-items:center;background:#fff;padding:5px 5px 5px 14px;gap:11px;max-width:min(620px,58%);border-radius:7px;color:#354437;box-shadow:0 4px 18px #0002}
+form input{flex:1;border:none;outline:none!important;padding:5px 0}
+form:focus-within{outline:3px solid var(--gold);outline-offset:3px}
+form button,.primary{background:var(--gold);color:#20271e;font-weight:bold;padding:10px 21px;border-radius:4px}
+form button:hover,.primary:hover{background:#ffd482;color:#1e241d;text-decoration:none}
+.filterbar{background:#fffefa;border-bottom:1px solid #d7dbd3}
+.filters{display:grid;grid-template-columns:1.05fr 1.55fr .85fr 1.35fr 1fr auto;gap:15px;padding:14px 0 16px;align-items:end}
+.filters label{font-size:14px;font-weight:bold;min-width:0}
+select{display:block;font-weight:400;font-size:15px;padding:9px 32px 9px 10px;width:100%;border:1px solid #cbd1c9;border-radius:5px;appearance:none;white-space:nowrap;text-overflow:ellipsis;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='7' viewBox='0 0 12 7'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23303931' stroke-width='1.5' fill='none'/%3E%3C/svg%3E") right 12px center no-repeat}
+label select{margin-top:5px}
+#reset{font-size:15px;font-weight:bold;color:var(--green);height:41px}
+.context{padding:18px 0;gap:10px;flex-wrap:wrap}
+#n{font:bold 21px Plex;letter-spacing:-.6px}
+#source{color:var(--quiet);font-size:14px;border-left:1px solid #c5cabe;padding-left:14px}
+.context .flex{gap:13px;flex-wrap:wrap;justify-content:flex-start}
+#csv{font-size:15px;color:var(--green);font-weight:bold}
+#sort{width:auto;border:0;background-color:transparent;font-weight:400;font-size:15px}
+.workspace{display:grid;grid-template-columns:minmax(0,42fr) minmax(0,58fr);align-items:start;gap:20px}
+.results,#detail,dialog{background:#fffefa;border:1px solid #d7dbd3;border-radius:10px;overflow:hidden}
+.results{background:#fff}
+.entry{display:flex;align-items:flex-start;border-bottom:1px solid var(--line);padding-right:12px;position:relative}
+.entry .item{display:block;text-align:left;flex:1;padding:17px 0 18px 20px}
+.entry .item:hover{text-decoration:none}
+.entry:hover{background:#f8f9f6}
+.entry.chosen{box-shadow:inset 4px 0 #e39b27;background:#fff6df}
+.entry .item:focus-visible{outline-offset:-3px}
+.meta,.muted,#page,footer{font-size:14px;color:var(--quiet)}
+.meta{display:flex;gap:8px;align-items:center;flex-wrap:wrap;row-gap:3px}
+.meta b{color:var(--green)}
+.item strong{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere;font-size:18px;line-height:1.28;margin:6px 0 7px;letter-spacing:-.35px}
+.item .muted{display:block;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.pin{margin:13px 0 0 6px;color:#657067;padding:7px}
+.pin[aria-pressed=true] svg,.marked svg{fill:var(--gold);color:var(--ink)}
+.pages{padding:15px}.pages button,.outline{border:1px solid #c8cfc3;background:#fffefa;padding:8px 13px;font-size:14px;border-radius:5px;font-weight:bold;color:var(--green)}
+#detail{position:sticky;top:10px;max-height:calc(100vh - 20px);overflow-y:auto;scrollbar-width:thin;scroll-margin-top:10px}
+.inside{padding:24px 26px}
+#detail h2{font:400 clamp(26px,2.15vw,37px)/1.16 Display,Georgia,serif;letter-spacing:-.8px;overflow-wrap:anywhere;margin:14px 0 9px}
+#detail .org{color:#49574c;overflow-wrap:anywhere}
+#detail .actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:19px}
+.primary{font-size:15px;background:#225442;color:white;border-radius:5px;padding:10px 16px}
+.primary:hover{background:#143f30;color:white}
+.nav{display:flex;padding:0 24px;gap:23px;border-bottom:1px solid var(--line)}
+.nav button{font-size:15px;color:var(--quiet);font-weight:bold;border-bottom:3px solid transparent;padding:12px 0 10px}
+.nav [aria-pressed=true]{color:var(--green);border-color:var(--green)}
+.nav button:hover{text-decoration:none}
+#pane{padding:22px 26px 26px;overflow-wrap:anywhere}
+#pane h3{font-size:17px;margin:20px 0 7px}
+#pane h3:first-child{margin-top:0}
+blockquote{margin:9px 0 5px;border-left:3px solid #dfa240;background:#f6f5ed;padding:13px 16px;font-size:16px;line-height:1.56}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px}
+.info b,.info span{display:block;font-size:15px}
+.info span{font-size:14px;color:var(--quiet);margin-bottom:3px}
+.file,.relative{display:block;width:100%;text-align:left;overflow-wrap:anywhere;padding:14px 0;border-bottom:1px solid var(--line)}
+.file:first-child,.relative:first-child{padding-top:0}
+.file b,.relative b{display:block;color:var(--green);margin-bottom:4px}
+.file a{margin-top:6px;color:var(--green);font-weight:bold;font-size:15px}
+.relative:hover{background:#f8f9f6}
+.empty{padding:32px 23px}.empty p{margin:8px 0 18px;color:var(--quiet)}
+footer{padding:20px 0 32px}footer p{margin-bottom:7px}
+dialog{width:min(1110px,95%);max-height:90vh;overflow:auto;padding:25px;color:var(--ink)}
+dialog::backdrop{background:#09231bc0}dialog h2{font:400 28px Display,Georgia,serif}
+#comparison{overflow-x:auto;margin-top:12px}
+table{width:100%;border-collapse:collapse;text-align:left;table-layout:fixed}
+th,td{padding:12px;vertical-align:top;border:1px solid var(--line);overflow-wrap:anywhere}
+th{width:130px;background:#f1f2eb;font-size:14px}td a{color:var(--green);font-weight:bold}
+#notice{position:fixed;bottom:15px;left:50%;transform:translateX(-50%);background:#162c22;color:white;border-radius:6px;padding:11px 16px;z-index:5}
+#back{display:none}
+.pick{display:grid;gap:6px;max-height:155px;overflow:auto;margin-bottom:14px}.pick label{display:flex;gap:8px;cursor:pointer}.pick input{accent-color:var(--green)}.meta{overflow-wrap:anywhere}.item{overflow:hidden}.org{font-size:17px}@media(min-width:1051px){.filters.simple{grid-template-columns:1.15fr 1.65fr .85fr 1.45fr auto}}
+@media(max-width:1050px){.filters{grid-template-columns:1fr 1.5fr 1fr}.inside,#pane{padding:18px}.workspace{gap:12px}.nav{padding:0 18px;gap:16px}.nav button{font-size:14px}.entry .item{padding-left:14px}#source{font-size:13px}}
+@media(max-width:760px){
+header .line{height:57px}.brand{font-size:17px;gap:5px}.brand svg{width:27px}header .flex{gap:12px}header button{font-size:14px}header button svg{display:none}#compare{padding:6px;font-size:13px}#savedCount{padding:1px 6px}.wrap{width:92%}
+.hero .wrap{padding:23px 0 22px}.hero:before{background-position:58% 32%;background-size:cover}.hero{background:#1d281f}.hero .wrap{text-shadow:0 2px 7px #0009}
+h1{font-size:clamp(35px,8vw,46px);max-width:10em;letter-spacing:-1.2px;line-height:1.02;margin:9px 0 19px}
+form{max-width:100%;gap:6px;padding-left:10px}form button{padding:8px 12px;font-size:15px}.kicker{font-size:11px;letter-spacing:1.3px}
+.filters{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:9px 12px;padding:12px 0}.filters label{font-size:13px}select{padding-left:8px;padding-right:26px;background-position:right 8px center;font-size:16px}
+.context{padding:15px 0;gap:7px}.context .flex{gap:10px}.context .flex:first-child{width:100%}#source{border:0;padding:0;flex-basis:100%}#sort{padding-left:0}.workspace{display:block}#detail{position:static;max-height:none;margin-bottom:16px}
+body.reading .results,body:not(.reading) #detail{display:none}#back{display:inline-flex;margin:0 0 16px;color:var(--green);font-weight:bold}
+#detail .tag{letter-spacing:1px}.nav{gap:15px}.info{gap:12px}.inside,#pane{padding:16px}.pin{margin-left:0}.nav{padding:0 14px}.meta{font-size:13px}#detail h2{font-size:27px}
+dialog{padding:15px}table{table-layout:auto;min-width:660px}th{width:95px}#notice{width:92%;text-align:center}
+}
+@media(max-width:375px){.brand{font-size:15px}.brand svg{width:23px}header .flex{gap:7px}header button{font-size:13px;gap:4px}#compare{font-size:12px}form input{font-size:14px}.nav{gap:11px}}
+@media print{.filterbar,header,.hero form,.context,.results,footer,#back,.nav,.actions,#notice,#saveRecord{display:none!important}.hero{background:none;color:#131916}.hero:before{display:none}.kicker{color:#234}.hero .wrap{padding:0}.hero h1{font-size:25px}.workspace,#detail{display:block!important;position:static;max-height:none;overflow:visible}#detail{border:0}.inside,#pane{padding:8px}.file a:after{content:attr(href);font-size:12px}.file a{display:block}body:has(dialog[open]) main,body:has(dialog[open]) .hero{display:none}dialog[open]{position:static;width:100%;max-height:none;border:0}dialog button{display:none}dialog::backdrop{background:white}}
+</style></head>
+<body>
+<svg style="display:none" aria-hidden="true"><symbol id="bookmark" viewBox="0 0 24 24"><path d="M5 4Q5 2 7 2H17Q19 2 19 4V22L12 17 5 22Z"/></symbol>
+<symbol id="links" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></symbol></svg>
+<header><div class="wrap line"><a class="brand" href="https://dataworkswithai.com/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 40 32" aria-hidden="true" style="stroke:none"><path fill="currentColor" d="M0 32L12 1h7L9 32M28 32L24 1h7l8 31"/><path stroke="white" stroke-width="2" stroke-dasharray="6 4" d="M18 32L21 1"/></svg>DataWorksWithAI</a>
+<div class="flex"><button id="short" aria-pressed="false"><svg aria-hidden="true"><use href="#bookmark"/></svg>Saved <span id="savedCount">0</span></button><button id="compare">Compare</button></div></div></header>
+<div class="hero"><div class="wrap"><div class="kicker">U.S. Toll procurement</div>
+<h1>Historical RFP Explorer</h1>
+<form id="search" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg><input type="search" id="q" placeholder="Search projects or agencies" aria-label="Search titles, agencies, references and indexed excerpts"><button>Search</button></form>
+</div></div>
+<main><div class="filterbar"><div class="wrap filters">
+<label>Jurisdiction<select id="state"></select></label>
+<label>Agency<select id="agency"></select></label>
+<label>Year<select id="year"></select></label>
+<label>Project type<select id="topic"></select></label>
+<label id="statusbox">Screening<select id="status"></select></label>
+<button id="reset">Clear filters</button>
+</div></div>
+<div class="wrap">
+<div class="context line"><div class="flex"><h2 id="n" aria-live="polite"></h2><span id="source"></span></div>
+<div class="flex"><select aria-label="Sort results" id="sort"><option value="new">Newest first</option><option value="old">Oldest first</option><option value="name">Title A–Z</option><option value="org">Agency A–Z</option></select><button id="csv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4v16h16V4ZM4 10h16M10 10v10M4 15h16"/></svg>Export CSV</button></div></div>
+<div class="workspace">
+<section class="results" aria-label="Search results"><div id="list"></div><div class="pages line"><button id="prev">Previous</button><span id="page"></span><button id="next">Next</button></div></section>
+<article id="detail" tabindex="-1" aria-label="Procurement details"></article>
+</div>
+<footer><p id="basis"></p><p>Project types are title-based suggestions. Similar projects use shared title terms and topics. Source links reflect the archive and may move. The gantry image is an AI illustration.</p></footer>
+</div></main>
+<dialog id="dialog" aria-labelledby="dialogTitle"><div class="line"><h2 id="dialogTitle">Compare projects</h2><button class="outline" id="close">Close</button></div><p id="compareHelp" class="muted"></p><div id="comparison"></div></dialog>
+<div id="notice" role="status" hidden></div>
+<script id="payload" type="application/json">@@DATA@@</script>
+<script>@@APP@@</script>
+<!-- @@LICENSE@@ -->
+</body></html>

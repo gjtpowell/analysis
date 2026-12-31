@@ -1,0 +1,494 @@
+{
+ "d7d7c19b3c5ee40f9b8858e97c5a2173e3afab1b10bbbb71369bfac22acee41d": {
+  "agency": "BATA",
+  "ref": "ATCAS-II",
+  "year": 2009,
+  "title": "Advanced toll collection and accounting",
+  "state": "CA",
+  "url": "https://www.rfpdb.com/process/download/name/New-Advanced-Toll-Collection-and-Accounting-System.pdf",
+  "page": 18,
+  "excerpt": "the project deliverables listed in Section 7.8 of Appendix A - ATCAS II Scope of Work. 7. Provide a representative sample System Design Document which includes a description of the System Development Life Cycle (SDLC) methodology. 8. Describe Proposer\u2019s recommended approach for providing maintenance for in-lane equipment as well as ATCAS II system software and hardware."
+ },
+ "1a3a7444fb391e806eb8c77be8ea2d9b91c1b332610618103afd1784f53faf0f": {
+  "agency": "NCTA",
+  "ref": "MONROE-74",
+  "year": 2016,
+  "title": "Monroe Expressway and US-74 roadside toll collection",
+  "state": "NC",
+  "url": "https://www.ncdot.gov/divisions/turnpike/Documents/RTCS_Request_for_Proposal.pdf"
+ },
+ "4ad57946e78a0cc722caa06b77ee8e9bf8ea7a0d140b28d8ff3fca714abe948a": {
+  "agency": "NCTA",
+  "ref": "SRTCS-2023",
+  "year": 2023,
+  "title": "Statewide roadside toll collection",
+  "state": "NC",
+  "url": "https://connect.ncdot.gov/business/Turnpike/ProcurementsLibrary/SRTCS-RFP_Addendum%2010.pdf"
+ },
+ "28b586ae2e7f103dc155f62de26a1f94d6da4cea4df14fe869bf95f3f99197fa": {
+  "agency": "POHR",
+  "ref": "MAIL-2025",
+  "year": 2025,
+  "title": "BreezeBy invoice printing and mailing",
+  "state": "OR",
+  "url": "https://www.portofhoodriver.com/files/8d3c4ef92/d2.RFP-Mailing%2BServices_with%2Blegal%2Bcomments%2Bincorporated.pdf",
+  "page": 4,
+  "excerpt": "River is seeking a qualified Contractor to provide Invoice Printing and Mailing Services to support the Port\u2019s BreezeBy tolling system by ensuring the accurate and timely delivery of toll invoices to bridge users. 2.02 BACKGROUND The Port is transitioning to an all-electronic tolling system for the Hood River-White Salmon Interstate Bridge."
+ },
+ "a6a48ea86aca13f38a52cacdcf16e4f6f850a918752dea450234cf4e158ffadb": {
+  "agency": "RMTA",
+  "ref": "TCS-2025",
+  "year": 2025,
+  "title": "Toll collection services",
+  "state": "VA",
+  "url": "https://www.ibtta.org/sites/default/files/documents/RFP/RMTA-TCS-RFP-2025-03-12.pdf",
+  "page": 14,
+  "excerpt": "The Scope of the Toll Collection Service (TCS) includes: 2.1.1 \u2022 \u2022 \u2022 \u2022 \u2022 RMTA System Implementation, Integration, and Management Integrate the AUTHORITY\u2019S project requirements into the VENDOR\u2019S existing service framework. Create and manage interfaces with the required external entities. Manage and operate an end-to-end toll collection system for unpaid Pay-by-Plate transactions in the continental U.S."
+ },
+ "fffd3bd4d06cea17255ef1e626f72a10efecc427797593813d7e7c01924f5c40": {
+  "agency": "RMTA",
+  "ref": "TSS-2017",
+  "year": 2017,
+  "title": "Toll system and services",
+  "state": "VA",
+  "url": "https://www.rmtaonline.org/wp-content/uploads/2017/03/RMTA_TSS-2017_03242017.pdf",
+  "page": 5,
+  "excerpt": "The work to be performed is at the Authority\u2019s toll facilities located in and around Richmond, Virginia (\u201cToll Facilities\u201d). Figures 1-1 and 1-2 provide locational information, traffic counts, and price pertaining to the Toll Facilities. Tolling Specification 06 describes lane-specific configurations including the tolling equipment for on and off-ramps."
+ },
+ "4549fe4f0966bba155dd62270771bfca38bd498b02c7dc90d214231d9c8ce490": {
+  "agency": "RMTA",
+  "ref": "ETC-2021",
+  "year": 2021,
+  "title": "Electronic toll collection",
+  "state": "VA",
+  "url": "https://www.rmtaonline.org/wp-content/uploads/2021/08/1.-RFP-Package.pdf"
+ },
+ "8badaad5c78e56d2a642564b51aa79b9028eb93d3d62fab9d6908a58634a90d6": {
+  "agency": "THEA",
+  "ref": "T-5525",
+  "year": 2025,
+  "title": "Roadside toll collection system",
+  "state": "FL",
+  "url": "https://www.tampa-xway.com/wp-content/uploads/2026/03/T-5525-Roadside-Toll-Collection-System-Addendum-4-clean-3.11.26.pdf"
+ },
+ "36348e2095c893306b4b61b0e92255f3fcfddcd7463e4ec269a5c8aed4a3bc53": {
+  "agency": "IFA",
+  "ref": "RIVERLINK-COLLECTIONS",
+  "year": 2022,
+  "title": "RiverLink collection agency",
+  "state": "IN/KY",
+  "url": "https://www.in.gov/ifa/files/LSIORB_VOLUME-I_COLLECTIONS_AGENCY_PROCUREMENT_04222022.pdf",
+  "page": 5,
+  "excerpt": "the successful Proposer (\u201cCollection Agency\u201d, herein the \u201cContractor\u201d) develop a Project which consists of supplying collection agency services for collecting past due debts placed Toll Services Provide 2 (\u201cTSP2\u201d) with the Contractor. Proposers must comply with these Instructions to Proposers (\u201cITP\u201d) during the procurement and in their respective Proposals."
+ },
+ "58a51aa77a86d71fe224eb83885b3a192071f28b2a31020097e800f3b5f08e53": {
+  "agency": "IFA",
+  "ref": "RIVERLINK-RTCS",
+  "year": 2022,
+  "title": "RiverLink replacement roadside system",
+  "state": "IN/KY",
+  "url": "https://secure.in.gov/ifa/files/LSIORB-Roadside-Toll-Collection-System-Replacement-RFP-Volume-I-Addendum-1-20220323-Clean.pdf",
+  "page": 4,
+  "excerpt": "the successful Proposer (\u201cRoadside System Provider 2\u201d, herein \u201cRSP2\u201d) develop a Project which consists of providing the Roadside Toll Collection System (\u201cRTCS\u201d) equipment for five (5) toll plazas between two locations of tolled bridges over the Ohio River. Proposers must comply with these Instructions to Proposers (\u201cITP\u201d) during the procurement and in their respective Proposals."
+ },
+ "69b2bf998e6e3f1865a3c12d8136d740ecf1c8c97508c752d23141b0b17c7268": {
+  "agency": "RITBA",
+  "ref": "21-08",
+  "year": 2021,
+  "title": "Pell Bridge all-electronic tolling",
+  "state": "RI",
+  "url": "https://www.ritba.org/wp-content/uploads/2021/10/RFP-21-08-Toll-Collection-System-Upgrade.pdf"
+ },
+ "3e1f74355fe84e45d3b3dd9e66e014e3d489414dc1b5d0fdc73f04f229eb8c46": {
+  "agency": "PTC",
+  "ref": "08-10340-1540",
+  "year": 2008,
+  "title": "Interstate 80 open road electronic toll collection",
+  "state": "PA",
+  "url": "https://files.paturnpike.com/production/docs/default-source/1cc02247-901a-4d76-afb9-208d52474661/100338.pdf"
+ },
+ "a89e856f88aa046d655bb6198d20c4a9e8c35e7edc0fdaf8a9959afa306f647e": {
+  "agency": "PTC",
+  "ref": "16-10495-7252",
+  "year": 2016,
+  "title": "Cashless tolling system implementation and maintenance",
+  "state": "PA",
+  "url": "https://files.paturnpike.com/production/docs/default-source/1cc02247-901a-4d76-afb9-208d52474661/100824.pdf"
+ },
+ "d863da52940425b67233bfa5b954149124b5b7d7be5820fcdf790731175ac5cc": {
+  "agency": "PTC",
+  "ref": "17-20000-8064",
+  "year": 2017,
+  "title": "Armored courier services",
+  "state": "PA",
+  "url": "https://files.paturnpike.com/production/docs/default-source/1cc02247-901a-4d76-afb9-208d52474661/100960.pdf"
+ },
+ "f00e148dd45b4691d9ce56f959b5d944082c61210e2b44e2250802f75f2c7b41": {
+  "agency": "SRTA",
+  "ref": "17-095",
+  "year": 2017,
+  "title": "Customer service system",
+  "state": "GA",
+  "url": "https://atltransit.ga.gov/wp-content/uploads/2017/11/RFP-Final-17-095.pdf",
+  "page": 19,
+  "excerpt": "the project\u2019s delivery Included in this scope of work is system hosting, which will not be on SRTA\u2019s premises. This scope of services does not include roadside tolling systems functionality, dynamic pricing or trip building. Complete toll/parking/transit/etc. transactions will be submitted to the CSS for processing and reconciliation."
+ },
+ "2c60eca2f283469d53a8e3da36adf13b0b5a031d47fb2d53c4c272c4c11b2438": {
+  "agency": "IFA",
+  "ref": "LSIORB-2014",
+  "year": 2014,
+  "title": "Ohio River bridges toll services",
+  "state": "IN/KY",
+  "url": "https://www.in.gov/dA/e565c032eb/RFP-Final-ITP.pdf?language_id=1"
+ },
+ "6fecf4ce0bb5287390464e09fffe1d7509102123b96bb3af180038e0f373ec15": {
+  "agency": "DE",
+  "ref": "1601",
+  "year": 2013,
+  "title": "E-ZPass customer service center and DMV",
+  "state": "DE",
+  "url": "https://bidcondocs.delaware.gov/dot/dot_1601dmv-callctr_rfp-rev.pdf"
+ },
+ "216a8c68002eeadeaa7557aba10392e4409cef60c610455056d9f5e8a0ecc156": {
+  "agency": "IFA",
+  "ref": "RIVERLINK-CSC",
+  "year": 2020,
+  "title": "RiverLink customer service center and back office",
+  "state": "IN/KY",
+  "url": "https://www.in.gov/ifa/files/ORB_Volume-I_20200929.pdf"
+ },
+ "5cd5a19c6b441762a81f84a9cbf4150623204151ee68faa1339cbbdba5a2a1e4": {
+  "agency": "PTC",
+  "ref": "17-10340-7782",
+  "year": 2017,
+  "title": "Mobile cashless tolling service",
+  "state": "PA",
+  "url": "https://files.paturnpike.com/production/docs/default-source/1cc02247-901a-4d76-afb9-208d52474661/100900.pdf"
+ },
+ "71c3ac5bbe88a05ae0d39bc2c3fbe4d0e25b3158672d16e7696fa25791acbcb4": {
+  "agency": "PTC",
+  "ref": "10-10350-2433",
+  "year": 2010,
+  "title": "REQUEST FOR PROPOSALS FOR EVERETT FARES WAREHOUSE/OFFICE INFRASTRUCTURE CABLING",
+  "state": "PA",
+  "url": "https://files.paturnpike.com/production/docs/default-source/1cc02247-901a-4d76-afb9-208d52474661/100461.pdf?sfvrsn=b71620cb_6",
+  "page": 6,
+  "excerpt": "this project will not be made without prior Commission approval, and then only in coordination with the Issuing Office. I-20. Commission Participation. Unless specifically noted in this section, Proposers must provide all services to complete the identified work."
+ },
+ "fd9606b3740ac4aa1b5dad9772194db7bf87500423fdbea8f045b608697f0822": {
+  "agency": "PTC",
+  "ref": "18-10495-8121",
+  "year": 2018,
+  "title": "Pennsylvania Turnpike Commission REQUEST FOR PROPOSALS FOR Cashless Tolling System Implementation and Maintenance",
+  "state": "PA",
+  "url": "https://files.paturnpike.com/production/docs/default-source/1cc02247-901a-4d76-afb9-208d52474661/101001.pdf?sfvrsn=672bbdf9_3",
+  "page": 5,
+  "excerpt": "this RFP. 1.4 Problem Statement. Proposers are to provide an efficient, cost-effective, revenue secure Cashless Tolling System that includes Design, development, testing, installation and Maintenance Services for the Cashless Tolling System as further set forth in Exhibit A Scope of Work."
+ },
+ "8570720969cd8ccf30c2b5d5adafd0efa8890859f4fda61c75e308b3c670fb8e": {
+  "agency": "PTC",
+  "ref": "19-10420-8397",
+  "year": 2019,
+  "title": "REQUEST FOR PROPOSALS FOR Marketing/Public Relations Services for Cashless Tolling Communications",
+  "state": "PA",
+  "url": "https://files.paturnpike.com/production/docs/default-source/1cc02247-901a-4d76-afb9-208d52474661/101055.pdf?sfvrsn=33faebff_5",
+  "page": 18,
+  "excerpt": "this RFP is to effectively partner with a proposer to develop and implement an integrated strategic marketing and outreach plan. Services would include professional advertising, marketing, public relations, media tactics and overall communications strategy for the next cashless tolling conversions as well as the full implementation of cashless tolling across the PA Turnpike system. IV-2. Nature and Scope of the Project."
+ },
+ "5e2873833936f2e7b0920d0c1dff6b8ade34a1d090e80ab437e00447b3f58410": {
+  "agency": "PTC",
+  "ref": "20-10230-8784",
+  "year": 2020,
+  "title": "REQUEST FOR PROPOSALS FOR Debt Collection Services",
+  "state": "PA",
+  "url": "https://files.paturnpike.com/production/docs/default-source/1cc02247-901a-4d76-afb9-208d52474661/101134.pdf?sfvrsn=23dc437b_5",
+  "page": 4,
+  "excerpt": "PTC is seeking proposals for Services for delinquent toll payment and any other debt owed to the PTC. A scope of work is provided in Part IV. The PTC\u2019s Contract Manager may authorize changes in processes and/or procedures from time to time as determined by operational needs. All such changes shall conform to applicable statutes and guidelines regarding the establishment and maintenance of such agreement. I-5. Type of Contract."
+ },
+ "2fe1de66d2ad3bce4a617497774ab1520e535f6f687674785d125ef8660aceef": {
+  "agency": "PTC",
+  "ref": "08-10420-1633",
+  "year": 2008,
+  "title": "CSC/VPC Technical Requirements October 2008 Pennsylvania Turnpike Commission 10/17/2008 REQUEST FOR PROPOSALS FOR Electronic Toll Collection (ETC) Customer Service Center (CSC)/ Violation Processing Center (VPC) Technica",
+  "state": "PA",
+  "url": "https://files.paturnpike.com/production/docs/default-source/1cc02247-901a-4d76-afb9-208d52474661/100351.pdf?sfvrsn=ff22648_5"
+ },
+ "c6bab84827ea2505408fe669538410d56773880cd8d9e65fc65ee369faf3c518": {
+  "agency": "PTC",
+  "ref": "04-142-2869",
+  "year": 2004,
+  "title": "Pennsylvania Turnpike Commission Request for Proposals #04-142-2869 Service Plaza Development Project October 20, 2004",
+  "state": "PA",
+  "url": "https://files.paturnpike.com/production/docs/default-source/1cc02247-901a-4d76-afb9-208d52474661/100115.pdf?sfvrsn=ce4f479f_5",
+  "page": 16,
+  "excerpt": "the successful Proposer(s) will be expected to alter their plans accordingly. \u00b7 Transition Planning: Proposer(s) must assume operational and maintenance responsibilities for all available sites at the commencement of their contract. Essential services across the system must be provided without significant disruption."
+ },
+ "5da10b0058412e978bdfede7f6ce4c290f37c531068e6d6837abbf90efe68733": {
+  "agency": "PTC",
+  "ref": "11-64500-3244",
+  "year": 2011,
+  "title": "REQUEST FOR PROPOSALS FOR ATM Services at Turnpike Service Plazas and PTC Central Administration Building",
+  "state": "PA",
+  "url": "https://files.paturnpike.com/production/docs/default-source/1cc02247-901a-4d76-afb9-208d52474661/100485.pdf?sfvrsn=ec08119e_5",
+  "page": 3,
+  "excerpt": "the Commission employees at the Central Administration Building. The current contract expires in November 2011. The Pennsylvania Turnpike Commission is seeking a qualified ATM contractor to provide ATM services. A detailed work statement is provided in Part IV of this RFP. I-5. Type of Contract. It is proposed that if a contract is entered into as a result of this RFP, it will be a Revenue Sharing agreement with the Commission."
+ },
+ "67ffd9eddc61c1ce40230d07659903522ea0d17c8adac758c67585068d2df753": {
+  "agency": "PTC",
+  "ref": "15-10230-7272",
+  "year": 2015,
+  "title": "REQUEST FOR PROPOSALS FOR Debt Collection Services",
+  "state": "PA",
+  "url": "https://files.paturnpike.com/production/docs/default-source/1cc02247-901a-4d76-afb9-208d52474661/100818.pdf?sfvrsn=27e73812_5"
+ },
+ "b5753714c97509d57e37daa63292788bc2bda9d31ab0513ffbeea3b81a0fe63b": {
+  "agency": "PTC",
+  "ref": "12-20000-3540",
+  "year": 2012,
+  "title": "REQUEST FOR PROPOSALS FOR Armored Courier Services",
+  "state": "PA",
+  "url": "https://files.paturnpike.com/production/docs/default-source/1cc02247-901a-4d76-afb9-208d52474661/100548.pdf?sfvrsn=9abf5212_3",
+  "page": 3,
+  "excerpt": "this RFP, it will be a fee for services with one provider servicing the entire Turnpike system. The Commission reserves the right to use multiple providers if that option better fits the Commission\u2019s needs. The Commission may in its sole discretion undertake negotiations with Proposers whose proposals as to price and other factors show them to be qualified, responsible, and capable of performing the work. I-6."
+ },
+ "9afbd52fc23e3f66fb0b99e4978d52f1fc1421cb85fc5e49d1d82e10e74a89f1": {
+  "agency": "PTC",
+  "ref": "16-64500-7479",
+  "year": 2016,
+  "title": "REQUEST FOR PROPOSALS FOR ATM Services at Turnpike Service Plazas, PTC Central Administration Building and Turnpike Industrial Park Building",
+  "state": "PA",
+  "url": "https://files.paturnpike.com/production/docs/default-source/1cc02247-901a-4d76-afb9-208d52474661/100843.pdf?sfvrsn=97aae17b_5",
+  "page": 7,
+  "excerpt": "this project will not be made without prior Commission approval, and then only in coordination with the Issuing Office. I-21. Commission Participation. Unless specifically noted in this section, Proposers must provide all services to complete the identified work. I-22. Revenue Sharing. The revenue sharing shall be placed in a separately sealed envelope within the sealed proposal and kept separate from the technical submittal. I-23."
+ },
+ "290a4acca17d840c38a46201351445d4553fea60a4811c77da3826dd11e073b8": {
+  "agency": "PTC",
+  "ref": "09-10460-1953",
+  "year": 2009,
+  "title": "REQUEST FOR PROPOSALS FOR TRUCK PARKING SPACE ELECTRIFICATION AT NEW STANTON SERVICE PLAZA",
+  "state": "PA",
+  "url": "https://files.paturnpike.com/production/docs/default-source/1cc02247-901a-4d76-afb9-208d52474661/100406.pdf?sfvrsn=6dcbde5f_5",
+  "page": 12,
+  "excerpt": "the Project. Design, construction, operation and maintenance services are required in conjunction with a truck electrification system at the Commission\u2019s New Stanton Service Plaza Auxiliary Truck Parking site. Design The proposer will be responsible for all aspects of the system design."
+ },
+ "3c65e053dd8ab8e9c836b64b4099fc75b28c4752b77432eac824d753d3d690db": {
+  "agency": "DRJTBC",
+  "ref": "C-691A",
+  "year": 2025,
+  "title": "C-691A Professional Engineering Services Trenton-Morrisville Toll Bridge All Electronic Tolling (AET) and Pennsylvania Avenue Interchange Design",
+  "state": "PA/NJ",
+  "url": "https://www.drjtbc.org/wp-content/uploads/C-691ARFPFinal.pdf",
+  "page": 7,
+  "excerpt": "this project is to provide the design to convert the existing T-M Toll Bridge\u2019s existing toll plaza to an AET facility and to improve the US Route 1 / Pennsylvania Avenue interchange. It is anticipated there will be one (1) construction contract."
+ },
+ "7152acc1a0ca8f9eba205752d322cd00e419e552161bbb575aa0a560e686da13": {
+  "agency": "DRJTBC",
+  "ref": "CM-642A",
+  "year": 2024,
+  "title": "CM-642A for Professional Consulting Services Uhlerstown-Frenchtown Toll-Supported Bridge Rehabilitation Construction Management/Construction Inspection Services",
+  "state": "PA/NJ",
+  "url": "https://www.drjtbc.org/wp-content/uploads/CM-642ARFPFinal.pdf",
+  "page": 4,
+  "excerpt": "the project limits and closure of the bridge to pedestrians. Westbound traffic heading from NJ over to PA will be detoured north over the Upper Black Eddy - Milford Toll Supported Bridge. The contractor will be able to utilize half of the bridge width and approach roadway width as construction zones, in alternating stages of construction. Overnight bridge closures are anticipated for specific work activities."
+ },
+ "73dbca071e0b5e87f6986cc428f18d037d907d0f41bc84ecdf595acec8793abf": {
+  "agency": "DRJTBC",
+  "ref": "C-754A",
+  "year": 2024,
+  "title": "C-754A Professional Engineering Services New Hope \u2013 Lambertville Toll Bridge All Electronic Tolling (AET) Conversion Design",
+  "state": "PA/NJ",
+  "url": "https://www.drjtbc.org/wp-content/uploads/C-754ARFPFinal.pdf",
+  "page": 7,
+  "excerpt": "the Commission\u2019s intent to let a project that can be efficiently and economically completed in one (1) construction season (construction Contract Award to Contract Final Completion). Project Area The project area includes the New Jersey approach roadway, the Pennsylvania approach roadway, the toll plaza and the New Hope \u2013 Lambertville Toll Bridge."
+ },
+ "5261f03d5b068456fbefe4d24b7bc4cc6078eab0c368208b4a8c6718e9848911": {
+  "agency": "DRJTBC",
+  "ref": "C-697A",
+  "year": 2024,
+  "title": "C-697A Professional Engineering Services Preliminary Engineering and Environmental Documentation for the Washington Crossing Bridge Replacement",
+  "state": "PA/NJ",
+  "url": "https://www.drjtbc.org/wp-content/uploads/C-697ARFPFinal.pdf",
+  "page": 15,
+  "excerpt": "The Consultant shall provide preliminary bridge-type design services in support of developing alternatives. The scope and level of design shall be of sufficient detail to support the Alternatives Analysis (Part V) portion of the Project. 2) Preliminary Roadway Design The Consultant shall obtain/provide preliminary roadway-type design services in support of developing alternatives."
+ },
+ "49b009d145c0a019f77eec4c4001663667a11c29febdef6400990aa66648371b": {
+  "agency": "DRJTBC",
+  "ref": "C-782A",
+  "year": 2023,
+  "title": "C-782A Professional Engineering Services Underwater Substructure Improvement Design- All Regions",
+  "state": "PA/NJ",
+  "url": "https://www.drjtbc.org/wp-content/uploads/C-782ARFPFinal.pdf",
+  "page": 3,
+  "excerpt": "the Commission. This Request for Proposal\u2019s (RFP) Scope of Services consists of three (3) parts: \u25aa Part I \u2013 General Activities of the Consultant; \u25aa Part II \u2013 Condition Assessment Report, Plans and Recommendations; \u25aa Part III \u2013 Preliminary Design, Final Design and Post Design Services SCOPE OF SERVICES The scope of the work outlined below is based on findings from the 2021/2022 Underwater Inspection Reports."
+ },
+ "84a9f9a388307cba80ed243991e42f0b8e09c48598b350e2e487061032e0d5bf": {
+  "agency": "DRJTBC",
+  "ref": "C-772A",
+  "year": 2022,
+  "title": "C-772A Professional Engineering Services Construction Inspection Services Task Order Agreement",
+  "state": "PA/NJ",
+  "url": "https://www.drjtbc.org/wp-content/uploads/C-772ARFPFinal.pdf",
+  "page": 8,
+  "excerpt": "the Commission\u2019s Executive Director and/or his/her designee. When the services of the Prime Consultant are desired, the Commission will provide the Prime Consultant with a letter-form Request for Task Order Assignment Proposal, with accompanying Task Order Assignment Agreement, Sample Key Project Milestone Deliverable Dates, Problem Statement, Sample Consultant\u2019s Scope of Services, Sample Project Schedule, and Sample Fee Summary."
+ },
+ "5b869f9540dd73ee46d5fe88e2a3818885998378e127cec5c21092e8adb9cde6": {
+  "agency": "DRJTBC",
+  "ref": "C-761A",
+  "year": 2021,
+  "title": "C-761A Professional Engineering Services Traffic Engineering Consultant \u2013 2021\u20132022 Annual Reports",
+  "state": "PA/NJ",
+  "url": "https://www.drjtbc.org/wp-content/uploads/C-761ARFP.pdf",
+  "page": 2,
+  "excerpt": "This RFP is for professional engineering services to include preparation of a study for bridge traffic and revenue projections. The services shall include the preparation of an Annual Traffic Engineering Report to include Toll Supported Bridge volume and Toll Bridge traffic volume and revenue projections for 2021 (projecting 2022 figures) and 2022 (projecting 2023 figures)."
+ },
+ "a77f8a98975714fa41bda15c3b268653d0cf8a8458a3268c0fa91e8a62190d4a": {
+  "agency": "DRJTBC",
+  "ref": "C-770A",
+  "year": 2022,
+  "title": "C-770A Electronic Toll Collection / Tolling Task Order Assignment Consultant",
+  "state": "PA/NJ",
+  "url": "https://www.drjtbc.org/wp-content/uploads/C-770ARFPFinal.pdf",
+  "page": 7,
+  "excerpt": "the work they intend to perform. 1. Electronic Toll Collection, Conventional Toll Collection, Open Road Tolling, and All Electronic Tolling a) Tolling studies and design to: (1) Convert an existing conventional plaza to All Electronic Tolling (2) Implement new tolling technology throughout the Commission\u2019s toll lanes (3) Expand/modify the Commission\u2019s existing toll plazas (4) Project traffic and revenue for existing or new toll bri"
+ },
+ "d1978b0d91dfc1c0e3454b03eeb41875aa85acd087aa6a7fbcd30ba0fcc10e8e": {
+  "agency": "DRJTBC",
+  "ref": "C-771A",
+  "year": 2022,
+  "title": "C-771A Professional Engineering Services Facilities Task Order Agreement",
+  "state": "PA/NJ",
+  "url": "https://www.drjtbc.org/wp-content/uploads/C-771ARFPFINAL.pdf",
+  "page": 6,
+  "excerpt": "the Commission\u2019s Executive Director and/or his/her designee. When the services of the Prime Consultant are desired, the Commission will provide the Prime Consultant with a letter-form Request for Task Order Assignment Proposal, with accompanying Task Order Assignment Agreement, Sample Key Project Milestone Deliverable Dates, Problem Statement, Sample Consultant\u2019s Scope of Services, Sample Project Schedule, and Sample Fee Summary."
+ },
+ "fb307a385f70b15329fab66d4911923c43541fba1f2d3987abd663eb2d5537f1": {
+  "agency": "DRJTBC",
+  "ref": "C-760A",
+  "year": 2021,
+  "title": "C-760A Professional Engineering Services Construction Management Services Task Order Agreement",
+  "state": "PA/NJ",
+  "url": "https://www.drjtbc.org/wp-content/uploads/C-760ARFPFinal.pdf",
+  "page": 2,
+  "excerpt": "this RFP. The consultant team responding to this RFP shall demonstrate in their proposal, as a minimum, collective previous project experience, including Project Descriptions (client, fee, description of service), meeting the requirements similar to that of PADOT prequalification categories of Construction Inspection, Construction Support Services, Design Support Services, or equivalent NJDOT prequalification categories\u2019 experience"
+ },
+ "4b174b2f1b7acbc226a3baf31efd933bba75d0256df0708abbbe783d0f9b3c27": {
+  "agency": "DRJTBC",
+  "ref": "C-757A",
+  "year": 2020,
+  "title": "C-757A Professional Engineering Services General Engineering Consultant \u2013 2021 \u2013 2022 Annual Inspections",
+  "state": "PA/NJ",
+  "url": "https://www.drjtbc.org/wp-content/uploads/C-757ARFPFinal.pdf",
+  "page": 2,
+  "excerpt": "The Commission is planning its first stand-alone Maintenance Facility not located adjacent to a Toll Bridge. Design is underway to build a maintenance facility at land owned off Woodbourne Road in Langhorne. While not yet under construction (at the time of this RFP), the Consultant should note the Commission\u2019s intent to include this facility in future facility inspections."
+ },
+ "13d5520dcec15b38780bff180b1c0cf065b5e277666da9c9d6c4399e3ef41db1": {
+  "agency": "DRJTBC",
+  "ref": "C-750A",
+  "year": 2020,
+  "title": "C-750A Professional Engineering Services Structural/Civil Task Order Agreement",
+  "state": "PA/NJ",
+  "url": "https://www.drjtbc.org/wp-content/uploads/C-750ARFPFinal.pdf",
+  "page": 2,
+  "excerpt": "this RFP shall demonstrate in their Proposal, as a minimum, collective previous project experience, including Project Descriptions (client, fee, description of service), meeting the requirements similar to that of the following PennDOT technical desciplines: Bridge Inspection; Structure Design and Roadway Design or NJDOT prequalification categories: I-1, Bridge Inspection; B-1, Bridge Design and H-1, Highway Design."
+ },
+ "07f5f615c22dfd55b34b98683e112e72a246b7c3e1c93bf8e76e10595d9feae8": {
+  "agency": "DRJTBC",
+  "ref": "C-704A",
+  "year": 2018,
+  "title": "C-704A Professional Engineering Services Construction Inspection Services Task Order Agreement",
+  "state": "PA/NJ",
+  "url": "https://www.drjtbc.org/wp-content/uploads/C-704ARFPFinal.pdf",
+  "page": 9,
+  "excerpt": "the Commission\u2019s Executive Director and/or his/her designee. When the services of the Prime Consultant are desired, the Commission will provide the Prime Consultant with a letter-form Request for Task Order Assignment Proposal, with accompanying Task Order Assignment Agreement, Sample Key Project Milestone Deliverable Dates, Problem Statement, Sample Consultant\u2019s Scope of Services, Sample Project Schedule, and Sample Fee Summary."
+ },
+ "0cff7cba5f348879237ca4f7b2c10ee5ca4075892a54e83ca391381a1d8e8f42": {
+  "agency": "DRJTBC",
+  "ref": "C-733A",
+  "year": 2018,
+  "title": "C-733A Professional Engineering Services Construction Management Services Task Order Agreement",
+  "state": "PA/NJ",
+  "url": "https://www.drjtbc.org/wp-content/uploads/C-733ARFP.pdf",
+  "page": 2,
+  "excerpt": "this RFP. The consultant team responding to this RFP shall demonstrate in their proposal, as a minimum, collective previous project experience, including Project Descriptions (client, fee, description of service), meeting the requirements similar to that of PADOT prequalification categories of Construction Inspection, Construction Support Services, Design Support Services, or equivalent NJDOT prequalification categories\u2019 experience"
+ },
+ "75526dfbe2d975cfb8f754c90ee34cbb68c61daba89ed339301e59c49786b6d9": {
+  "agency": "DelDOT",
+  "ref": "DE_1715_1716",
+  "year": 2014,
+  "title": "Toll violation collection services 1715-1716",
+  "state": "DE",
+  "url": "https://bidcondocs.delaware.gov/DOT/DOT_1715-6Collection_RFP.pdf"
+ },
+ "990d3f2180e621af42fe8217501097a1e688f54ffb94059f9eb9549ce30d9b02": {
+  "agency": "Louisiana DOTD",
+  "ref": "LA_H004791",
+  "year": 2018,
+  "title": "Belle Chasse Bridge and Tunnel P3 H.004791",
+  "state": "LA",
+  "url": "https://dotd.la.gov/media/bwmfyi2h/01-belle-chasse-rfp-red-line-10-4-18.pdf"
+ },
+ "33592aceb4fe3b404e23db370f086c6e1a2cdfbf4544dbb5782adfc44c43477a": {
+  "agency": "RITBA",
+  "ref": "RI_CSC_2021",
+  "year": 2021,
+  "title": "Customer service back office, July 2021",
+  "state": "RI",
+  "url": "https://www.ritba.org/wp-content/uploads/2021/07/RITBA-Customer-Service-Back-Office-System-RFP-21-06_-7-22-21.pdf"
+ },
+ "8077f30ef3fa4e7c0a2ae1bc1ec4f3601b145fbe88685437a27c831c004b5c6a": {
+  "agency": "DelDOT",
+  "ref": "DE_1960S",
+  "year": 2019,
+  "title": "Collection services 1960S",
+  "state": "DE",
+  "url": "https://bidcondocs.delaware.gov/DOT/DOT191960-Collections_rfp.pdf"
+ },
+ "3b10eadfddfe07560a75f686b97822e166ba93f5c7ca9ab09564fe8a55a8effd": {
+  "agency": "RITBA",
+  "ref": "RI_22_02",
+  "year": 2022,
+  "title": "Claiborne Pell Bridge electronic tolling 22-02",
+  "state": "RI",
+  "url": "https://www.ritba.org/wp-content/uploads/2022/03/RITBA_AET_SYSTEM_RFP_22-02.pdf"
+ },
+ "7a33535ad388d61f9be7450021ead301d2106ae2bda9cf5aa29b01b9776708ee": {
+  "agency": "VTA",
+  "ref": "VTA_S19160",
+  "year": 2019,
+  "title": "US 101 express lanes phase 5 S19160",
+  "state": "CA",
+  "url": "https://www.vta.org/system/files?file=2019-09%2FRFP+S19160+Silicon+Valley+Express+Lanes+Program+US-101+Phase+5_1.pdf"
+ },
+ "961579be0885247d38b1a3cfe10d0d728436ca37719c83f20af04d3ff6137385": {
+  "agency": "GNOEC",
+  "ref": "GNO_2022_004",
+  "year": 2022,
+  "title": "Traffic engineering services 2022-004",
+  "state": "LA",
+  "url": "https://thecauseway.us/wp-content/uploads/2022/09/RFP-For-Traffic-Engineers-Final.pdf"
+ },
+ "f414ee90e63eb5fffa9cc8009d509760d405028c18217f1a10eec1528f0b907e": {
+  "agency": "IAG Service Corporation",
+  "ref": "IAG_202007001",
+  "year": 2020,
+  "title": "E-ZPass group legal services 2020-07-001",
+  "state": "MULTI",
+  "url": "https://www.ohioturnpike.org/docs/default-source/procurement/rfp-outside_counsel_servicecorp_final-7-27-2020.pdf"
+ },
+ "3354b1f2bc995436a361a655e7492f03ec3689754c3f76636313752111c85786": {
+  "agency": "Georgia SRTA",
+  "ref": "SRTA_20_005",
+  "year": 2019,
+  "title": "Traffic and revenue consulting 20-005",
+  "state": "GA",
+  "url": "https://srta.ga.gov/wp-content/uploads/2021/11/Parts-1-and-2-Solicitation-Offer-and-Award-and-Scope-RFP-20-005.pdf"
+ },
+ "f80378b74449792e66984ed7c92d109efd342f55773ca3177782a64119145b9b": {
+  "agency": "THEA",
+  "ref": "THEA_T0222",
+  "year": 2022,
+  "title": "Tolls operations managed services T-0222",
+  "state": "FL",
+  "url": "https://tampa-xway.com/wp-content/uploads/2022/03/MANAGED-SERVICES-RFP-T-0222-Revised-SB-3.28.22.pdf"
+ }
+}
