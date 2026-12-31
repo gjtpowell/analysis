@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Toll award explorer | DataWorksWithAI</title>
+<link rel="stylesheet" href="dashboard.css"></head>
+<body>
+<header><div class="wrap">
+<div class="brand"><svg viewBox="0 0 40 32" width="36" aria-hidden="true"><path fill="#55e4c8" d="M0 32L12 1h7L9 32M28 32L24 1h7l8 31"/><path stroke="white" stroke-width="2.2" stroke-dasharray="6 4" d="M18 32L21 1"/></svg><a href="https://dataworkswithai.com/">DataWorksWithAI</a><span>FICTIONAL SAMPLE</span></div>
+<h1>Toll award explorer</h1><p>Compare contract values and estimate costs for a new project.</p>
+</div></header>
+<main class="wrap">
+<div id="error" role="alert" hidden></div>
+<div class="tools">
+<label>Project scope<select id="scope"></select></label>
+<label>State<select id="state"></select></label>
+<label>Award year<select id="year"></select></label>
+<button id="reset">Reset filters</button><button id="print">Print report</button>
+</div>
+<div id="app" hidden>
+<div class="stats">
+<div>Comparable awards<strong id="count"></strong><small id="coverage"></small></div>
+<div>Total award value<strong id="sum"></strong><small>Nominal US dollars</small></div>
+<div>Median cost per lane<strong id="median"></strong><small>Each award counts once</small></div>
+<div>Median bids per award<strong id="bids"></strong><small id="vendors"></small></div>
+</div>
+<div class="grid">
+<section class="plot"><div class="row"><h2>Award comparison</h2><div class="toggle"><button id="unit" aria-pressed="true">Per lane</button><button id="total" aria-pressed="false">Total</button></div></div>
+<div id="chart"></div><div id="hint">Select a point or an award below to inspect its price.</div>
+<div id="focus" aria-live="polite"></div></section>
+<section class="model"><div class="kicker">SCENARIO ESTIMATE</div>
+<h2>What would your project cost?</h2><label for="lanes">Planned lanes <output id="qty"></output></label>
+<input type="range" id="lanes" min="1" max="40" value="12">
+<div id="estimate" aria-live="polite"></div>
+<p id="method"></p></section>
+</div>
+<section class="tablebox">
+<div class="row"><div class="toggle" id="tabs"><button id="awards" aria-pressed="true">Awards</button><button id="winners" aria-pressed="false">Vendors</button><button id="review" aria-pressed="false">Review</button></div><button id="export">Export CSV</button></div>
+<p id="caption"></p>
+<div class="scroller"><table><thead id="columns"></thead><tbody id="records"></tbody></table></div>
+</section></div>
+<footer><p><b>Demonstration only.</b> All authorities, vendors and awards are fictional. Amounts exclude any inflation adjustment. Records with a review note are excluded from all comparisons and estimates.</p>
+<div class="actions"><a id="download" href="sample.csv" download="sample.csv">Download sample CSV</a><label class="load">Open local CSV<input type="file" id="upload" accept=".csv,text/csv"></label></div><p id="source"></p></footer>
+</main><script src="dashboard.js"></script></body></html>

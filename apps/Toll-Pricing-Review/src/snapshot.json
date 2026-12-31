@@ -1,0 +1,47 @@
+{
+  "total": 12333,
+  "unchecked": 11903,
+  "flagged": 430,
+  "flags": [
+    [
+      "Missing procurement reference",
+      297,
+      "Link the award to the RFP",
+      [
+        "Match the agency and solicitation number",
+        "to the original award notice. Check the",
+        "contract value before using it as a benchmark."
+      ]
+    ],
+    [
+      "Multiple award values",
+      56,
+      "Identify the award amount",
+      [
+        "Compare the listed amounts with the signed",
+        "award. Separate the base price from optional",
+        "years, amendments and other bids."
+      ]
+    ],
+    [
+      "Zero or negative amount",
+      9,
+      "Check the original entry",
+      [
+        "Look for a credit, a placeholder or a missing",
+        "price in the source table. Keep unresolved",
+        "values out of cost comparisons."
+      ]
+    ],
+    [
+      "Over $10 billion",
+      6,
+      "Verify the scale",
+      [
+        "Check the units and decimal placement.",
+        "Confirm whether the amount covers one",
+        "contract or an entire capital program."
+      ]
+    ]
+  ]
+}

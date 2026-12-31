@@ -1,0 +1,56 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Historical pricing review | DataWorksWithAI</title>
+<style>
+@font-face{font-family:'DM Sans';src:url('400Regular.ttf')}@font-face{font-family:'DM Sans';font-weight:700;src:url('700Bold.ttf')}
+*{box-sizing:border-box}
+body{font-family:'DM Sans',sans-serif;margin:0;background:#edf3f6;color:#09243f;min-height:100svh;display:grid;place-items:center}
+main{width:min(96vw,1570px,calc((100svh - 100px)*16/9));min-width:min(96vw,1060px);margin:18px auto}
+#panel{background:white;box-shadow:0 8px 32px #12395815;border-radius:15px;overflow:hidden}
+#desktop{position:relative}svg{width:100%;display:block}
+button,a{font:inherit;cursor:pointer;color:inherit;display:inline-flex;align-items:center;font-weight:bold;gap:8px;border-radius:9px;text-decoration:none}
+button{border:0;background:none;padding:0}
+button:focus-visible,a:focus-visible{outline:3px solid #ed9e28;outline-offset:1px}
+#desktop button{position:absolute;height:7.78%;width:55.21%;left:3.82%}
+#desktop button:hover{box-shadow:inset 0 0 0 2px #008472}
+nav{display:flex;align-items:center;gap:14px;margin:16px 0 0;color:#456174;font-size:1rem}
+nav span{margin-right:auto}
+nav button,nav a{padding:10px 16px;background:white;border:1px solid #ccdae1;color:#09243f;font-size:.9375rem}
+nav a{background:#09243f;color:white;border-color:#09243f}
+nav svg{width:18px;height:18px;stroke:currentColor;stroke-width:1.7;fill:none}
+nav a:hover,nav button:hover{background:#006e68;color:white}
+#mobile{display:none}
+#panel:fullscreen{display:flex;align-items:center;justify-content:center;background:#071f36;border-radius:0}
+#panel:fullscreen #desktop{width:min(100vw,177.77778vh)}
+@media (max-width:999px){
+main{width:min(100%,680px);min-width:0;margin:0}#desktop,nav button{display:none}#mobile{display:block}#panel{border-radius:0}header{padding:26px 5% 22px;background:#09243f;color:white}
+header small{font-size:.875rem;color:#9ee7e0}h1{font-size:clamp(1.6rem,6vw,2.2rem);margin:10px 0 16px;letter-spacing:-1px}header div{height:135px;background:url(bridge.svg) right center/auto 100% no-repeat;margin:0 -5.55% 15px}dl{display:flex;justify-content:space-between;margin:0}dl div{display:contents}dt{display:flex;flex-direction:column;font-size:.875rem}dt b{font-size:1.65rem}dt:last-child b{color:#ffcd79}
+article{padding:18px 5%}h2{font-size:1.25rem;margin:0 0 7px}article button{display:grid;grid-template-columns:1fr auto;width:100%;text-align:left;padding:10px;margin-bottom:3px;letter-spacing:-.45px}
+article button[aria-pressed=true]{background:#e3f6f3;color:#00796e}article span{grid-column:1/-1;background:linear-gradient(90deg,#4485a7 var(--pct),#e7eef1 var(--pct));height:7px;border-radius:3px}article button[aria-pressed=true] span{background:linear-gradient(90deg,#009987 var(--pct),#d1e8e9 var(--pct))}section{background:#f0f6f8;margin-top:13px;padding:16px;border-radius:10px;line-height:1.4}strong{font-size:1.5rem;color:#00796e}h3{margin:6px 0}footer{color:#4a6477;font-size:.875rem;padding:0 5% 18px}nav{padding:0 5% 20px;margin-top:12px}nav span{font-size:.875rem}nav a{white-space:nowrap}}
+@media print{@page{size:landscape;margin:0}nav,#mobile{display:none}#desktop{display:block}main{width:100%;min-width:0;margin:0}#panel{box-shadow:none;border-radius:0}body{background:white}}
+</style>
+<main>
+<div id="panel">
+<div id="desktop"><svg viewBox="0 0 1440 810" aria-label="U.S. toll procurement. Historical pricing review. @total pricing records, @unchecked unchecked and @flagged flagged for review.">@art</svg>@btns</div>
+<div id="mobile"><header><small>DataWorksWithAI &nbsp; / &nbsp; U.S. toll procurement</small><h1>Historical pricing review</h1><div></div><dl><dt><b>@total</b>Pricing records</dt><dt><b>@unchecked</b>Unchecked</dt><dt><b>@flagged</b>Flagged</dt></dl></header>
+<article><h2>Selected pricing flags</h2>@rows<div aria-live="polite">@details</div></article><footer>Historical snapshot. A record can have multiple flags. Each flag needs verification.<br>dataworkswithai.com</footer></div>
+</div>
+<nav><span>Select a flag to see what to check.</span><button id="present"><svg viewBox="0 0 24 24"><path d="M3 9V3H9M15 3H21V9M21 15V21H15M9 21H3V15"/></svg>Present</button><a id="save" download="Toll-Pricing-Review.png" href="review-0.png"><svg viewBox="0 0 24 24"><path d="M3 15V21H21V15M12 3V16M6 10L12 16L18 10"/></svg>Save PNG</a></nav>
+</main>
+<script>
+const all=s=>document.querySelectorAll(s),get=s=>document.getElementById(s)
+let active=0
+function show(i){
+active=i
+all('button[data-i]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.i===i))
+all('section').forEach((s,k)=>{s.hidden=k!==i;get('p'+k).setAttribute('display',i===k?'inline':'none')})
+get('save').href='review-'+i+'.png'
+}
+all('button[data-i]').forEach(b=>b.onclick=()=>show(+b.dataset.i))
+document.addEventListener('keydown',e=>{
+if(e.altKey||e.metaKey||e.ctrlKey||!['ArrowRight','ArrowLeft'].includes(e.key))return
+e.preventDefault();show((4+active+(e.key==='ArrowRight'?1:-1))%4)
+if(e.target.matches('button[data-i]'))e.target.parentNode.querySelector('[aria-pressed=true]').focus()
+})
+get('present').onclick=async()=>{try{await get('panel').requestFullscreen()}catch{window.print()}}
+if(!document.fullscreenEnabled){get('present').textContent='Print';get('present').onclick=()=>window.print()}
+</script></html>
