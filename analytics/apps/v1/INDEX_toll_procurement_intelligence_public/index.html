@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="description" content="Explore historical US toll RFPs, compare bids and build a response matrix with DataWorksWithAI.">
+<title>Toll Procurement Intelligence | DataWorksWithAI</title>
+<link rel="preload" as="image" href="assets/crossing.webp">
+<link rel="stylesheet" href="assets/page.css">
+<link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+<script defer src="assets/papaparse.min.js"></script><script defer src="assets/site.js"></script>
+</head><body>
+<a href="#apps" class="skip">Skip to applications</a>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+<symbol id="ne" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="menu" viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M2 18h20"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
+<symbol id="explorer" viewBox="0 0 24 24"><path d="M10 21H4V3h10l4 4v3M13 3v5h5M7 8h3m-3 4h3m-3 4h1M18.5 18.5 22 22"/><circle cx="15.5" cy="15.5" r="4.2"/></symbol>
+<symbol id="finder" viewBox="0 0 24 24"><path d="M9 4H2v16h7M15 4h7v16h-7M6 10h11l-3-3M18 14H7l3 3"/></symbol>
+<symbol id="map" viewBox="0 0 24 24"><path d="m2 5 7-3 6 3 7-3v17l-7 3-6-3-7 3zM9 2v17m6-14v17"/></symbol>
+<symbol id="bidder" viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21v-2c0-6.5 14-6.5 14 0v2m0-17a4 4 0 0 1 0 8m2 3q4 1 4 6"/></symbol>
+<symbol id="pricing" viewBox="0 0 24 24"><path d="m12 2 9 4v6q-1 6-9 10Q4 18 3 12V6zM8 12l3 3 5-6"/></symbol>
+<symbol id="analyzer" viewBox="0 0 24 24"><path d="M8 4H4v18h16V4h-4M9 2h6v4H9zM7 11l1.5 1.5 2-3m2.5 2h4M7 17l1.5 1.5 2-3m2.5 2h4"/></symbol>
+<symbol id="award" viewBox="0 0 24 24"><path d="M5 21v-6m6 6V9m6 12V6M2 11l6-6 4 3 8-6m-5 0h5v5"/></symbol>
+<symbol id="review" viewBox="0 0 24 24"><path d="M5 22V3q3-2 7 0t8 0v11q-4 2-8 0t-7 0"/></symbol>
+</svg>
+<header id="top"><div class="wrap bar">
+<a class="brand" href="#top"><img src="assets/mark.svg" width="38" height="34" alt="">DataWorksWithAI</a>
+<button id="toggle" aria-label="Menu" aria-expanded="false" aria-controls="navigation"><svg><use href="#menu"/></svg></button>
+<nav id="navigation" aria-label="Main">
+<button id="launcher" aria-controls="menuBox" aria-expanded="false">Applications <svg><use href="#down"/></svg></button>
+<a href="#example">RFP walkthrough</a><button class="info">Data sources</button>
+<a class="main" href="https://dataworkswithai.com/" target="_blank" rel="noopener">Visit main site <svg><use href="#ne"/></svg></a>
+</nav>
+<div id="menuBox" hidden><div id="quick"></div><a href="#apps">Browse all applications <svg><use href="#arrow"/></svg></a></div>
+</div></header>
+<main>
+<section class="hero" aria-roledescription="carousel" aria-label="Procurement tools">
+<img id="cover" src="assets/crossing.webp" alt="" fetchpriority="high">
+<div class="wrap scene">
+<div class="story" aria-live="polite" aria-atomic="true">
+<div class="eyebrow" id="topic">U.S. tolling &amp; infrastructure</div>
+<h1>Toll procurement<br><em>intelligence</em></h1>
+<p id="intro">Research past RFPs, compare bids and turn contract requirements into a plan for your proposal team.</p>
+<a id="start" class="cta" href="#apps"><span>Explore applications</span><svg><use href="#arrow"/></svg></a>
+</div>
+<div class="controls">
+<span id="position">01</span><span class="track"><b></b></span><span>03</span>
+<button id="prev" aria-label="Previous slide"><svg><use href="#arrow"/></svg></button><button id="next" aria-label="Next slide"><svg><use href="#arrow"/></svg></button>
+</div></div></section>
+<section class="wrap directory" id="apps">
+<div class="heading">
+<h2>Applications<sup id="count">06</sup></h2>
+<div id="tools"><div id="categories" role="group" aria-label="Application category"></div><label class="search"><svg><use href="#search"/></svg><input type="search" id="q" placeholder="Find an app" aria-label="Find an application"></label></div>
+</div>
+<p id="notice" role="status" hidden></p>
+<div id="links"></div><div id="zero" hidden>No matching applications. <button id="reset">Clear filters</button></div>
+<noscript>Enable JavaScript to load the application directory.</noscript>
+</section>
+<section id="example"><div class="wrap case">
+<div class="photo"><img loading="lazy" src="assets/gantry.webp" alt="Illustration of electronic toll equipment above a highway at dusk"><div>Richmond Metropolitan Transportation Authority<span>TCS-2025 &nbsp; / &nbsp; Virginia</span></div></div>
+<div class="walk"><div class="eyebrow">RFP walkthrough</div><h2>What has to happen <br>before go-live?</h2>
+<p>Page 39 of the toll collection services RFP sets two conditions for launch.</p>
+<blockquote>The VENDOR <mark>must</mark> complete all Operational Readiness Testing and receive AUTHORITY approval before proceeding with go-live activities.</blockquote>
+<a class="source" target="_blank" rel="noopener" href="https://www.ibtta.org/sites/default/files/documents/RFP/RMTA-TCS-RFP-2025-03-12.pdf#page=39">Original RFP · PDF page 39 <svg><use href="#ne"/></svg></a>
+<p>Assign the testing lead to record the results and the project manager to track written approval. Keep both references in the response matrix.</p>
+<a id="openClause" class="cta" href="../toll_rfp_requirements_analyzer_public/index.html">Open requirements analyzer <svg><use href="#arrow"/></svg></a>
+</div></div></section>
+</main>
+<footer><div class="wrap bottom"><a class="brand" href="https://dataworkswithai.com/"><img src="assets/mark.svg" width="32" height="29" alt="">DataWorksWithAI</a>
+<button class="info">Data sources</button><a href="https://dataworkswithai.com/" target="_blank" rel="noopener">dataworkswithai.com <svg><use href="#ne"/></svg></a><a class="up" href="#top">Back to top ↑</a></div></footer>
+<dialog aria-labelledby="notesTitle" id="notes"><div class="modalTitle"><h2 id="notesTitle">Data sources</h2><button id="dismiss" aria-label="Close"><svg><use href="#close"/></svg></button></div>
+<p>These examples use historical records and selected documents. Check original agency notices and amendments before relying on a result. The bridge and highway scenes are AI illustrations.</p>
+<div id="origins"></div><div id="local" hidden><strong>Local directory</strong><p>Opening this page from disk uses the packaged directory. To preview a revised applications.csv, choose it below.</p><input type="file" accept=".csv,text/csv" id="choose" aria-label="Select applications.csv"></div>
+<p id="feedback" role="status"></p></dialog>
+</body></html>

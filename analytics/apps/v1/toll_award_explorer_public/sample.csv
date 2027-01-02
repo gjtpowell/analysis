@@ -1,0 +1,29 @@
+id,year,state,authority,scope,lanes,award_usd,vendor,bidders,review_note
+D-101,2022,FL,Sunhaven Expressway,Lane retrofit,6,2130000,Cedar Lane Systems,4,
+D-102,2022,TX,Copper Ridge Tollway,Lane retrofit,12,4560000,Meridian Tollworks,3,
+D-103,2023,PA,Keystone Valley Link,Lane retrofit,8,3352000,Arcway Mobility,5,
+D-104,2023,NC,Pine Sound Crossing,Lane retrofit,10,4010000,Meridian Tollworks,4,
+D-105,2023,FL,Sunhaven Expressway,Lane retrofit,16,5760000,Arcway Mobility,6,
+D-106,2024,TX,Copper Ridge Tollway,Lane retrofit,20,8460000,Quartz Passage,4,
+D-107,2024,CA,Pacific Mesa Link,Lane retrofit,6,2820000,Cedar Lane Systems,3,
+D-108,2024,PA,Keystone Valley Link,Lane retrofit,14,6132000,Northline Lane Tech,4,
+D-109,2025,NC,Pine Sound Crossing,Lane retrofit,12,5040000,Meridian Tollworks,5,
+D-110,2025,NY,Elm River Tollway,Lane retrofit,18,8568000,Quartz Passage,3,
+D-111,2025,CA,Pacific Mesa Link,Lane retrofit,8,3616000,Northline Lane Tech,4,
+D-112,2026,NY,Elm River Tollway,Lane retrofit,10,4950000,Arcway Mobility,3,
+D-113,2022,NC,Pine Sound Crossing,New toll lanes,6,5112000,Arcway Mobility,4,
+D-114,2023,FL,Sunhaven Expressway,New toll lanes,14,11760000,Quartz Passage,6,
+D-115,2023,CA,Pacific Mesa Link,New toll lanes,8,7512000,Northline Lane Tech,4,
+D-116,2024,PA,Keystone Valley Link,New toll lanes,10,8860000,Meridian Tollworks,3,
+D-117,2025,NY,Elm River Tollway,New toll lanes,6,6078000,Arcway Mobility,3,
+D-118,2026,TX,Copper Ridge Tollway,New toll lanes,20,17960000,Cedar Lane Systems,5,
+D-119,2022,TX,Copper Ridge Tollway,Camera replacement,20,1580000,Cedar Lane Systems,6,
+D-120,2023,PA,Keystone Valley Link,Camera replacement,14,1302000,Meridian Tollworks,4,
+D-121,2024,CA,Pacific Mesa Link,Camera replacement,12,1248000,Quartz Passage,4,
+D-122,2025,NY,Elm River Tollway,Camera replacement,8,864000,Northline Lane Tech,3,
+D-123,2025,NC,Pine Sound Crossing,Camera replacement,10,900000,Arcway Mobility,5,
+D-124,2026,FL,Sunhaven Expressway,Camera replacement,18,1728000,Meridian Tollworks,4,
+D-125,2025,FL,Sunhaven Expressway,Lane retrofit,10,0,Quartz Passage,3,Zero amount. Confirm the award value before comparison.
+D-126,2026,PA,Keystone Valley Link,Lane retrofit,8,4180000,Arcway Mobility,4,"Two award values, possibly with separate option years."
+D-127,2024,CA,Pacific Mesa Link,New toll lanes,12,10000000000,Cedar Lane Systems,3,Check whether this covers the entire capital program.
+D-128,2023,NY,Elm River Tollway,Camera replacement,6,548000,Meridian Tollworks,5,Missing solicitation reference. Match to the award notice.
